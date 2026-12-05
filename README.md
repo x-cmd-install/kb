@@ -24,16 +24,6 @@ Total: **4,166** lines of code across **42** files in the top 5 languages.
 | Makefile | 20 | 0 | 1 | 1 |
 | ReStructuredText | 14 | 0 | 4 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **1.7 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (1/10) — Found 4/27 approved changesets -- score normalized to 1
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
-
 ## Source
 
 - **Upstream**: <https://github.com/gnebbia/kb>
@@ -46,7 +36,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,434 · **Forks**: 115 · **Open issues**: 69 · **Contributors**: 9
+- **Stars**: 3,433 · **Forks**: 115 · **Open issues**: 69 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -56,12 +46,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-14 | 1 | 0 | 1 | 1 | 1 | 2 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-10 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-15 | 1 | 0 | 1 | 1 | 1 | 2 |
 
 ## Improve this data
 
@@ -72,4 +62,4 @@ Install metadata for kb lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:01:52Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:41:12Z._
